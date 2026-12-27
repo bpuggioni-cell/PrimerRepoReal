@@ -1,4 +1,8 @@
 hola desde vs code
 
+<<<<<<< HEAD
 cambios local main
 otro cambio
+=======
+cambios desde dev
+>>>>>>> 1058819 (cambios desde dev)
